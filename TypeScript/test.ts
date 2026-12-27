@@ -1,4 +1,4 @@
 
 let ss:string= "efbvf";
 
-console.log(ss)
+console.log(ss);
